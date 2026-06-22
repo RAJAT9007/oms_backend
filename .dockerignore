@@ -1,0 +1,14 @@
+target/
+*.jar
+.git/
+.gitignore
+.idea/
+.vscode/
+*.iml
+Dockerfile
+mvnw
+mvnw.cmd
+.mvn/
+HELP.md
+README.md
+oms_postman_collection.json
